@@ -1,0 +1,29 @@
+.not-found {
+  text-align: center;
+}
+
+.code {
+  margin: 0;
+  color: #0f766e;
+  font-size: 5rem;
+  font-weight: bold;
+  line-height: 1;
+}
+
+h1 {
+  margin-top: 8px;
+}
+
+a {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #0f766e;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+a:hover {
+  background: #115e59;
+}

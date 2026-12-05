@@ -6,28 +6,28 @@ table {
 th,
 td {
   padding: 8px 12px;
-  border-bottom: 1px solid #e3e3e3;
+  border-bottom: 1px solid #e2e8f0;
   text-align: left;
 }
 
 th {
-  color: #7a1f3d;
+  color: #0f766e;
 }
 
 .level {
   display: inline-block;
   padding: 2px 10px;
   border-radius: 20px;
-  background: #f2e8ec;
-  color: #7a1f3d;
+  background: #ccfbf1;
+  color: #115e59;
   font-size: 0.85rem;
 }
 
 .copyright {
   margin-top: 32px;
   padding-top: 16px;
-  border-top: 1px solid #cccccc;
-  color: #777777;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
   font-size: 0.9rem;
   text-align: center;
 }

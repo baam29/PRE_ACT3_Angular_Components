@@ -8,19 +8,19 @@ ul {
 
 .skill {
   width: 100%;
-  border: 1px solid #d8c3cb;
+  border: 1px solid #e2e8f0;
   border-radius: 6px;
   padding: 10px 14px;
   background: #ffffff;
-  color: #252525;
+  color: #1e293b;
   text-align: left;
   font-size: 1rem;
   cursor: pointer;
 }
 
 .skill:hover {
-  border-color: #7a1f3d;
-  background: #f8f1f4;
+  border-color: #0f766e;
+  background: #ecfdf5;
 }
 
 @media (max-width: 600px) {
